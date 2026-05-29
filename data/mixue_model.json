@@ -1,0 +1,167 @@
+{
+  "brand": "蜜雪冰城",
+  "_note": "由 src/aggregate.py 从 facts.jsonl 重算，参数附带来源；区间值取中点。",
+  "gross_margin_series": {
+    "2022": {
+      "pct": 28.3,
+      "value": "28.3%",
+      "source_doc": "蜜雪冰城招股说明书（2）.pdf",
+      "page": 30,
+      "period": "2022"
+    },
+    "2024": {
+      "pct": 32.5,
+      "value": "32.5%",
+      "source_doc": "国金证券 -连锁茶饮行业研究.pdf",
+      "page": 16,
+      "period": "2024"
+    },
+    "2025H1": {
+      "pct": 31.6,
+      "value": "31.6%",
+      "source_doc": "国金证券 -连锁茶饮行业研究.pdf",
+      "page": 16,
+      "period": "2025H1"
+    },
+    "2024Q1-3": {
+      "pct": 32.4,
+      "value": "32.4%",
+      "source_doc": "蜜雪冰城：供应链壁垒与下沉红利双轮驱动，全球化打开长期空间.pdf",
+      "page": 29,
+      "period": "2024Q1-3"
+    },
+    "2023": {
+      "pct": 29.5,
+      "value": "29.5%",
+      "source_doc": "蜜雪冰城招股说明书（2）.pdf",
+      "page": 30,
+      "period": "2023"
+    },
+    "2021": {
+      "pct": 31.3,
+      "value": "31.3%",
+      "source_doc": "蜜雪冰城招股说明书（2）.pdf",
+      "page": 30,
+      "period": "2021"
+    },
+    "2024前九個月": {
+      "pct": 32.4,
+      "value": "32.4",
+      "source_doc": "蜜雪冰城招股说明书（2）.pdf",
+      "page": 327,
+      "period": "2024前九個月"
+    },
+    "2024前九个月": {
+      "pct": 32.4,
+      "value": "32.4%",
+      "source_doc": "蜜雪冰城招股说明书（2）.pdf",
+      "page": 30,
+      "period": "2024前九个月"
+    }
+  },
+  "gross_margin_baseline": {
+    "pct": 31.6,
+    "value": "31.6%",
+    "source_doc": "国金证券 -连锁茶饮行业研究.pdf",
+    "page": 16,
+    "period": "2025H1"
+  },
+  "gross_margin_baseline_period": "2025H1",
+  "cogs_composition_pct": {
+    "原材料": 92.5,
+    "运输": 3.0,
+    "员工薪酬": 1.6,
+    "折旧摊销": 0.5,
+    "其它": 2.4
+  },
+  "cogs_composition_src": {
+    "value": "原材料92.5%/运输3.0%/员工薪酬1.6%/折旧摊销0.5%/其它2.4%",
+    "source_doc": "蜜雪冰城：供应链壁垒与下沉红利双轮驱动，全球化打开长期空间.pdf",
+    "page": 29,
+    "period": ""
+  },
+  "raw_material_share_of_cogs_pct": 92.5,
+  "raw_material_breakdown": {
+    "糖类": {
+      "midpoint_pct": 22.5,
+      "value": "约20%-25%",
+      "source_doc": "蜜雪冰城：供应链壁垒与下沉红利双轮驱动，全球化打开长期空间.pdf",
+      "page": 29,
+      "period": "",
+      "normalized_pct": 23.56
+    },
+    "奶制品": {
+      "midpoint_pct": 17.5,
+      "value": "约15%-20%",
+      "source_doc": "蜜雪冰城：供应链壁垒与下沉红利双轮驱动，全球化打开长期空间.pdf",
+      "page": 29,
+      "period": "",
+      "normalized_pct": 18.32
+    },
+    "茶叶": {
+      "midpoint_pct": 12.5,
+      "value": "约10%-15%",
+      "source_doc": "蜜雪冰城：供应链壁垒与下沉红利双轮驱动，全球化打开长期空间.pdf",
+      "page": 29,
+      "period": "",
+      "normalized_pct": 13.09
+    },
+    "水果类": {
+      "midpoint_pct": 16.5,
+      "value": "约15%-18%",
+      "source_doc": "蜜雪冰城：供应链壁垒与下沉红利双轮驱动，全球化打开长期空间.pdf",
+      "page": 29,
+      "period": "",
+      "normalized_pct": 17.28
+    },
+    "咖啡豆": {
+      "midpoint_pct": 6.5,
+      "value": "约5%-8%",
+      "source_doc": "蜜雪冰城：供应链壁垒与下沉红利双轮驱动，全球化打开长期空间.pdf",
+      "page": 30,
+      "period": "",
+      "normalized_pct": 6.81
+    },
+    "粮食类": {
+      "midpoint_pct": 9.0,
+      "value": "约8%-10%",
+      "source_doc": "蜜雪冰城：供应链壁垒与下沉红利双轮驱动，全球化打开长期空间.pdf",
+      "page": 30,
+      "period": "",
+      "normalized_pct": 9.42
+    },
+    "包装材料": {
+      "midpoint_pct": 11.0,
+      "value": "约10%-12%",
+      "source_doc": "蜜雪冰城：供应链壁垒与下沉红利双轮驱动，全球化打开长期空间.pdf",
+      "page": 30,
+      "period": "",
+      "normalized_pct": 11.52
+    }
+  },
+  "raw_material_breakdown_sum_raw": 95.5,
+  "price_per_cup_rmb": {
+    "value": "7.19",
+    "source_doc": "蜜雪冰城：供应链壁垒与下沉红利双轮驱动，全球化打开长期空间.pdf",
+    "page": 17,
+    "period": "2023"
+  },
+  "cups_per_store_per_day": {
+    "value": "662",
+    "source_doc": "蜜雪冰城：供应链壁垒与下沉红利双轮驱动，全球化打开长期空间.pdf",
+    "page": 27,
+    "period": ""
+  },
+  "store_gross_margin_pct": {
+    "value": "55%",
+    "source_doc": "蜜雪冰城：供应链壁垒与下沉红利双轮驱动，全球化打开长期空间.pdf",
+    "page": 22,
+    "period": ""
+  },
+  "franchise_service_gross_margin_pct": {
+    "value": "82.6%",
+    "source_doc": "蜜雪冰城2025年度报告.pdf",
+    "page": 2,
+    "period": "2025"
+  }
+}
