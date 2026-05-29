@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Verbatim full-text extracted from copyrighted source docs (prospectuses / 券商研报).
+# Regenerable from the PDFs; not for redistribution.
+data/_extracted/
+data/_industry_report_text.txt
